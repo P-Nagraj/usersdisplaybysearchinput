@@ -1,0 +1,51 @@
+.user-card-container{
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    background-color: rgb(216, 211, 203);
+    height: 100px;
+    justify-content: space-between;
+    border-left:4px solid #1369d3;
+}
+.profile-pic{
+  width: 68x;
+  height: 68px;
+  border-radius: 30px;
+  margin-left: 12px;
+}
+.user-details-container{
+    margin-left: 18px;
+}
+.user-name {
+  font-size: 18px;
+  color: #12022f;
+  font-family: 'Roboto';
+  font-weight: bold;
+  margin-top: 0px;
+  margin-bottom: 8px;
+}
+.user-designation {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #594d6d;
+  margin: 0px;
+}
+.delete-img{
+    height: 15px;
+    width: 15px;
+   filter: sepia(10%) saturate(20%) brightness(90%);
+}
+.delete-button {
+ 
+  border: none;
+  cursor: pointer;
+  margin-left: 18px;
+  background-color: transparent;
+  /* Hide initially */
+  visibility: hidden;
+}
+.user-card-container:hover .delete-button {
+  /* Show on hover */
+  visibility: visible;
+}
